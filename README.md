@@ -19,7 +19,7 @@
 
 ## Usage
 
-There are a few different ways you can integrate Bootswatch into your project.
+There are a few different ways you can integrate Bootswatch into your project.telling people how to contribute to the project
 
 ### Via Pre-compiled Asset
 
